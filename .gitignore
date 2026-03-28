@@ -18,6 +18,8 @@ gunicorn.pid
 .claude
 CLAUDE.md
 
+packaging/archlinux
+
 MUSIC.md
 
 # Virtual environments
