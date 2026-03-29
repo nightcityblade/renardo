@@ -18,7 +18,8 @@ gunicorn.pid
 .claude
 CLAUDE.md
 
-packaging/archlinux
+packaging/archlinux/*
+!packaging/archlinux/PKGBUILD
 
 MUSIC.md
 
